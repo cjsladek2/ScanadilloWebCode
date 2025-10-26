@@ -83,7 +83,7 @@ export default function Home() {
           Hero Section
       ================================ */}
       <section className="relative text-center py-15 sm:py-15 overflow-visible">
-        <div className="absolute inset-0 bg-white/50 backdrop-blur-sm z-0" />
+        <div className="absolute inset-0 bg-white/85 backdrop-blur-sm z-0" />
         <div className="absolute inset-0 -z-10 pointer-events-none">
           <div className="absolute left-1/2 top-[-150px] -translate-x-1/2 w-[900px] h-[900px] bg-gradient-to-tr from-indigo-100 via-blue-50 to-green-100 opacity-80 blur-[120px]" />
         </div>

@@ -4,7 +4,7 @@ import { useState } from "react";
 
 export default function IngredientList({ analysisData }) {
   const [selectedIngredient, setSelectedIngredient] = useState(null);
-  const [sortOption, setSortOption] = useState("low"); // ✅ Added missing state
+  const [sortOption, setSortOption] = useState("label");
 
   if (!analysisData || !analysisData.success) {
     return (

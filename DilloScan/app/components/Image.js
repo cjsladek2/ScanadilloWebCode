@@ -64,7 +64,7 @@ export default function ImageUpload({ onIngredientsAnalyzed }) {
     setError(null); // Clear previous errors
     
     try {
-      const response = await fetch("http://localhost:8000/api/analyze-image", {
+      const response = await fetch("https://scanadillo-backend.onrender.com/api/analyze-image", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ image: imageData }),
@@ -84,7 +84,7 @@ export default function ImageUpload({ onIngredientsAnalyzed }) {
       }
     } catch (error) {
       console.error("API Error:", error);
-      setError("Could not connect to the server. Make sure the API is running on port 8000.");
+      setError("Could not connect to the server. Make sure the API is running.");
       onIngredientsAnalyzed(null);
     } finally {
       setAnalyzing(false);
